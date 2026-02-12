@@ -1,0 +1,33 @@
+/* ตกแต่ง Container หลัก */
+.list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px;
+}
+
+/* แถบสี่เหลี่ยมยาวๆ (Card Row) */
+.card-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 18px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+    border-left: 10px solid #ccc; /* เส้นหนาข้างหน้า */
+    transition: 0.3s;
+}
+
+.card-row:hover { transform: translateX(5px); }
+
+[cite_start]/* สีตามสถานะ [cite: 1] */
+.status-safe { border-left-color: #28a745 !important; }    /* เขียว */
+.status-warning { border-left-color: #ffc107 !important; } /* เหลือง */
+.status-danger { border-left-color: #dc3545 !important; }  /* แดง */
+
+.info h3 { margin: 0; font-size: 1.1rem; color: #333; }
+.info p { margin: 4px 0 0; color: #777; font-size: 0.85rem; }
+.value-box { text-align: right; }
+.value-box strong { font-size: 1.4rem; color: #222; display: block; }
+.value-box span { font-size: 0.75rem; color: #bbb; }
